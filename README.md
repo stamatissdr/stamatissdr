@@ -1,7 +1,7 @@
-- 👋 Hi, I’m @sdrhub
-- 👀 I’m interested in Information Technology.
-- 🌱 I’m currently studying Computer Science at the International Hellenic University.
-- 📫 Reach me through email: sidiras.stamatis@gmail.com .
+-  Hi, I’m @sdrhub
+-  I’m currently studying Computer Science at the International Hellenic University.
+-  I currently work as an IT Support at We Call Solutions.
+-  Reach me through email: sidiras.stamatis@gmail.com .
 
 <!---
 sdrhub/sdrhub is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
