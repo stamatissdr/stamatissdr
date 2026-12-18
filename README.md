@@ -15,6 +15,6 @@ Software developer working on enterprise integration and applied AI.
 |---|---|
 | [edge-ai-smart-factory](https://github.com/stamatissdr/edge-ai-smart-factory) | Thesis: YOLOv8n inference offloaded to Raspberry Pi 5 workers over MQTT, on K3s, with benchmarks |
 | [field-sentinel-showcase](https://github.com/stamatissdr/field-sentinel-showcase) | Architecture and engineering decisions of a multi-tenant SaaS for GACP compliance |
-| [personalportf](https://github.com/stamatissdr/personalportf) | My portfolio site (Astro, Tailwind, TypeScript): [stamatissdr.github.io/personalportf](https://stamatissdr.github.io/personalportf/) |
+| [Optimal Truck Route Finder](https://github.com/stamatissdr/Optimal-Truck-Route-Finder-Using-Ant-Colony-Optimization-ACO-) | Waste-truck route optimisation with Ant Colony Optimization in Python |
 
 [LinkedIn](https://www.linkedin.com/in/stamatis-sidiras-86585a283) · sidiras.stamatis@gmail.com
